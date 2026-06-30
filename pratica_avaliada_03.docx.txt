@@ -1,0 +1,244 @@
+﻿Uma imagem contendo placar, desenho, relógio
+
+Descrição gerada automaticamente 
+
+	ATIVIDADE PRÁTICA
+	Programação Orientada a Objetos
+	
+
+Instruções gerais:
+1. Utilize o IDE ou editor de código para desenvolver os algoritmos.
+2. Ao concluir os exercícios, envie todos os códigos criados no IDE ou editor de código para o Repositório criado na sua conta pessoal do Github
+3. Caso seja solicitado, adicione o link do Repositório do Github e os Prints dos códigos desenvolvidos na Plataforma Canvas.
+	Mantenha as entregas das Atividades em dia na Plataforma Canvas
+	
+
+EXERCÍCIOS
+Boas práticas:
+
+
+1. Leia o enunciado do exercício com atenção
+2. Observe as indicações de Entrada e Saída esperadas em cada exercício
+3. Observe com atenção os desenhos e diagramas inseridos nos exercícios para facilitar a compreensão
+4. Crie uma nova Workspace (pratica_avaliada_03) e para cada atividade crie um projeto Java. 
+5. Envie todos os projetos para um repositorio exclusivo (pratica_avaliada_03)
+6. Não altere os nomes dos métodos e atributos indicados na atividade. Caso não esteja explicito, procure utilizar nomes assertivos e objetivos
+7. Utilize o Cookbook e os Códigos guia como referências para a resolução dos exercícios
+8. Caso ainda fique alguma dúvida, consulte os instrutores da sua turma pelo Discord
+
+
+Conteúdos trabalhados nesta atividade:
+* Classes e objetos
+* Construtor e Encapsulamento
+* Herança e Polimorfismo (sobrescrita de métodos)
+* Tratamento de erros
+Atividade 01 - Sistema de Usuários
+
+
+Crie um sistema orientado a objetos para gerenciar usuários.
+Utilizando os conceitos de Herança e Polimorfismo, crie a Classe Administrador herdando a Classe Usuario, conforme o Diagrama de Classes abaixo:
+  
+
+
+
+________________
+
+
+Requisitos
+
+
+1. Classe Usuario:
+   * Classe concreta
+   * Atributos: nome e email
+   * Método construtor para inicializar os dois atributos
+   * Métodos get e set para todos os atributos
+   * Método visualizar para exibir todos os dados do usuário
+2. Classe Administrador:
+   * Herdar a Classe Usuario
+   * Atributo: nivelDeAcesso
+   * Método construtor para inicializar nome, email e nivelDeAcesso
+   * Métodos get e set para todos os atributos
+   * Sobrescrever o método visualizar para exibir o nível de acesso.
+3. Classe Validacao:
+   * Método para validar o atributo nome (não pode ser nulo ou vazio)
+   * Método para validar o atributo email (deve ser um e-mail válido)
+   * Dica: para validar o e-mail, utilize Expressões Regulares
+   * Os métodos de validação devem lançar exceções quando os dados forem inválidos. 
+4. Classe TestaUsuarios:
+   * Os dados não serão obtidos via teclado
+   * Criar métodos independentes para testar as funcionalidades e cenários de validação da aplicação. 
+5. Utilizar os métodos da classe Validacao nos construtores e nos métodos set das classes Usuario e Administrador, sempre que houver necessidade de validar os dados informados.
+6. Instanciar objetos das classes Usuario e Administrador nos testes que serão criados na Classe TestaUsuarios.
+7. Utilizar o método visualizar para exibir os dados dos objetos.
+8. Criar objetos com dados inválidos para demonstrar as validações.
+9. Utilizar estruturas try/catch para tratar as exceções.
+10. Cenários de teste sugeridos:
+   * Criação de um usuário válido
+   * Criação de um administrador válido
+   * Validação do nome
+   * Validação do e-mail
+________________
+
+
+Atividade 02 - Sistema de Veículos
+
+
+Desenvolva um sistema orientado a objetos para gerenciar veículos.
+Utilizando os conceitos de Herança e Polimorfismo, crie a Classe CarroEletrico herdando a Classe Carro, conforme o Diagrama de Classes abaixo:
+  
+
+
+
+
+
+________________
+
+
+Requisitos
+
+
+1. Classe Carro:
+   * Classe concreta
+   * Atributos: modelo e velocidade
+   * Método construtor para inicializar os dois atributos
+   * Métodos get e set para todos os atributos
+   * Método visualizar para exibir todos os dados do carro
+   * Método acelerar(valor) para aumentar a velocidade do carro em km/h
+2. Classe CarroEletrico:
+   * Herdar a Classe Carro
+   * Atributo: nivelBateria
+   * Método construtor para inicializar modelo, velocidade e nivelBateria
+   * Métodos get e set para todos os atributos
+   * Sobrescrever o método visualizar() para exibir o nível da bateria.
+   * Sobrescrever o método acelerar(valor) para consumir a bateria.
+3. Classe Validacao:
+   * Método para validar a aceleracao (número inteiro positivo e maior do que zero)
+   * Método para validar o nivel da bateria (número inteiro entre 0 e 100, inclusivo)
+   * Método para validar o nível insuficiente da bateria (consumo não pode ser maior do que o nível da bateria)
+   * Os métodos de validação devem lançar exceções apropriadas quando os dados informados forem inválidos. 
+4. Cálculo do consumo da bateria - Método aceleração - CarroEletrico
+   *    * O Valor de aceleração é o parâmetro do método acelerar
+   * O Consumo por aceleração será armazenado na constante CONSUMO_POR_ACELERACAO, com o valor 2, na Classe CarroEletrico
+   * Depois de calcular om consumo, valide o resultado com o método de validação do nível insuficiente da bateria
+   * Atualize o nivelBateria através da fórmula: 
+   * Atualize a velocidade 
+   * IMPORTANTE: CONSUMO_POR_ACELERACAO deve ser implementada como uma constante da classe CarroEletrico, não como um atributo de instância.
+   5. Classe TestaCarros:
+   * Os dados não serão obtidos via teclado
+   * Criar o método criarCarroEletrico(modelo, velocidade, bateria, aceleracao) para criar um novo carro elétrico
+   * Criar métodos independentes para testar as funcionalidades e cenários de validação da aplicação, utilizando o método criarCarroEletrico.
+   6. Utilizar os métodos da classe Validacao nos construtores e nos métodos set das classes Carro e CarroEletrico, sempre que houver necessidade de validar os dados informados.
+   7. Utilizar o método visualizar para exibir os dados dos objetos.
+   8. Criar objetos com dados inválidos para demonstrar as validações.
+   9. Utilizar estruturas try/catch para tratar as exceções.
+   10. Cenários de teste sugeridos:
+   * Criação de um carro elétrico
+   * Aceleração válida;
+   * Aceleração com valor inválido;
+   * Bateria insuficiente;
+   * Nível de bateria negativo;
+   * Nível de bateria acima de 100%;
+
+
+________________
+Exemplos:
+
+
+Entrada
+	Saída
+	Modelo: Tesla Model 3
+Velocidade inicial (km/h): 0
+Bateria (%): 20
+Aceleração (km/h): 30
+	Modelo: Tesla Model 3
+Velocidade atual: 30 km/h
+Bateria restante: 5%
+	________________
+
+
+Atividade 03 - Sistema de Notificações
+
+
+Crie um sistema orientado a objetos para envio de notificações por e-mail e SMS.
+Utilizando os conceitos de Herança e Polimorfismo, crie as Classes NotificacaoEmail e NotificacaoSMS herdando a Classe Notificacao, conforme o Diagrama de Classes abaixo:
+  
+
+ 
+________________
+
+
+Requisitos
+
+
+   1. Classe Notificacao:
+   * Classe concreta
+   * Atributo: destinatario
+   * Método construtor para inicializar o atributo
+   * Métodos get e set para todos os atributos
+   * Método enviar(mensagem) para enviar uma notificação
+   2. Classe NotificacaoEmail:
+   * Herdar a Classe Notificacao
+   * Método construtor para inicializar o email (destinatário)
+   * Sobrescrever o método enviar(mensagem) para enviar uma notificação por e-mail
+   3. Classe NotificacaoSMS:
+   * Herdar a Classe Notificacao
+   * Método construtor para inicializar o telefone (destinatário)
+   * Sobrescrever o método enviar(mensagem) para enviar uma notificação por SMS (numero do telefone)
+   4. Classe Validacao:
+   * Método para validar o atributo mensagem (não pode ser nula ou vazia)
+   * Método para validar o atributo destinatário (não pode ser nula ou vazia, pode ser um e-mail ou telefone celular válido (ddd + numero))
+   * Dica: para validar o e-mail e o telefone, utilize Expressões Regulares
+   * Os métodos de validação devem lançar exceções quando os dados forem inválidos. 
+   5. Classe TestaNotificacoes:
+   * Os dados não serão obtidos via teclado
+   * Criar o método criarNotificacao(tipo, destinatario, mensagem) para enviar as notificações. 
+   * O método criarNotificacao só deve aceitar os tipos Email ou SMS, e lançar um exceção para um tipo inexistente.
+   * Criar métodos independentes para testar as funcionalidades e cenários de validação da aplicação utilizando o método criarNotificacao. 
+   6. Utilizar os métodos da classe Validacao nos construtores e nos métodos set das classes Notificacao, NotificacaoEmail e NotificacaoSMS, sempre que houver necessidade de validar os dados informados.
+   7. Criar objetos com dados inválidos para demonstrar as validações.
+   8. Utilizar estruturas try/catch para tratar as exceções.
+   9. Cenários de teste sugeridos:
+   * Email válido
+   * SMS válido
+   * Mensagem vazia
+   * Destinatário vazio
+   * Tipo inexistente
+
+
+Exemplos:
+
+
+Entrada
+	Saída
+	Tipo: Email
+Destinatario: ana@email.com
+Mensagem: "Bem-vindo ao sistema"
+	Enviando Email para ana@email.com - Mensagem: Bem-vindo ao sistema
+	Tipo: SMS
+Destinatario: 11988887777
+Mensagem: "Seu código é 1234"
+	Enviando SMS para (11) 98888-7777 - Mensagem: Seu código é 1234
+	________________
+
+
+RUBRICA DE AVALIAÇÃO
+Critérios
+	Avaliações
+	Descrição
+	Este critério está vinculado ao objetivo de aprendizagem
+	Não entregue
+	0 pontos – A atividade não foi entregue ou não apresenta código funcional.
+	Este critério está vinculado ao objetivo de aprendizagem
+	Entrega incompleta e/ou sem todos os requisitos básicos
+	1 ponto – O código foi entregue, porém não atende a todos os requisitos solicitados (faltam conceitos, estruturas ou regras dos exercícios).
+	Este critério está vinculado ao objetivo de aprendizagem
+	Entrega com todos os requisitos básicos
+	2 pontos – O código atende corretamente a todos os requisitos solicitados no enunciado, apresentando funcionamento adequado e respostas esperadas para os cenários propostos.
+	Este critério está vinculado ao objetivo de aprendizagem
+	Entrega com todos os requisitos básicos e com alguns elementos a mais
+	3 pontos – O código atende a todos os requisitos solicitados e apresenta pequenas melhorias, como validações adicionais simples, melhor organização do código ou comentários explicativos.
+	Este critério está vinculado ao objetivo de aprendizagem
+	Entrega com todos os requisitos básicos e com elementos avançados além do solicitado
+	4 pontos – O código atende plenamente aos requisitos e demonstra aprofundamento, com validações completas, excelente organização, boas práticas consistentes, legibilidade, comentários claros e/ou funcionalidades extras relevantes.
+	Pontuação total: de 0 a 4 pontos.
+Generation Brasil -
